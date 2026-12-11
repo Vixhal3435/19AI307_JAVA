@@ -16,14 +16,23 @@ To write a Java program that creates a StringBuilder object using a given string
  ```
 /*
 Program to implement a StringBuilder Object Reference in Java
-Developed by: 
-RegisterNumber:  
+Developed by: VISHAL V
+RegisterNumber:212224040366  
 */
 ```
 
 ## Sourcecode.java:
+```
+public class Main {
+    public static void main(String[] args) {
+        String str1 = "Hello Java";
 
+        StringBuilder sb = new StringBuilder(str1);
 
+        System.out.println(sb);
+    }
+}
+```
 
 
 
@@ -31,6 +40,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="508" height="88" alt="image" src="https://github.com/user-attachments/assets/838ea600-28ed-472b-aa4d-4761d9d14614" />
 
 
 ## RESULT:
