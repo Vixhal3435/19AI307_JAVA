@@ -29,8 +29,8 @@
  ```
 /*
 Program to implement a final & Static using Java
-Developed by: Dhanussh Elango
-RegisterNumber: 212224040069
+Developed by: VISHAL V
+RegisterNumber: 212224040366
 */
 ```
 
