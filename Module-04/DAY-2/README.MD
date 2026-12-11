@@ -30,8 +30,8 @@ To create  a Java program to perform the inheritance concept for employee detail
  ```
 /*
 Program to implement a Inheritance using Java
-Developed by: Dhanussh Elango
-RegisterNumber: 212224040069
+Developed by: VISHAL V
+RegisterNumber: 212224040366
 */
 ```
 
